@@ -1,0 +1,16 @@
+<Solution>
+  <Configurations>
+    <Platform Name="Any CPU" />
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="DiabetesAdvisor.Agents/DiabetesAdvisor.Agents.csproj" />
+  <Project Path="DiabetesAdvisor.ApiService/DiabetesAdvisor.ApiService.csproj" />
+  <Project Path="DiabetesAdvisor.AppHost/DiabetesAdvisor.AppHost.csproj" />
+  <Project Path="DiabetesAdvisor.Application/DiabetesAdvisor.Application.csproj" />
+  <Project Path="DiabetesAdvisor.Domain/DiabetesAdvisor.Domain.csproj" />
+  <Project Path="DiabetesAdvisor.Infrastructure.Nightscout/DiabetesAdvisor.Infrastructure.Nightscout.csproj" />
+  <Project Path="DiabetesAdvisor.Infrastructure.Persistence/DiabetesAdvisor.Infrastructure.Persistence.csproj" />
+  <Project Path="DiabetesAdvisor.Infrastructure.SyncService/DiabetesAdvisor.Infrastructure.SyncService.csproj" />
+  <Project Path="DiabetesAdvisor.ServiceDefaults/DiabetesAdvisor.ServiceDefaults.csproj" />
+</Solution>

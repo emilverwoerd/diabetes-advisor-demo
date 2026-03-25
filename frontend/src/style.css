@@ -1,0 +1,95 @@
+:root {
+  font-family: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+
+  --color-text-primary: #0f172a;
+  --color-text-secondary: #475569;
+  --color-text-muted: #64748b;
+  --color-page-bg: #f8fafc;
+  --color-body-bg: #f1f5f9;
+  --color-panel-bg: #ffffff;
+  --color-panel-shadow: rgba(15, 23, 42, 0.08);
+  --color-control-bg: #e2e8f0;
+  --color-chip-active-bg: #0f172a;
+  --color-chip-active-text: #ffffff;
+  --color-chip-bg: #e2e8f0;
+  --color-button-bg: #2563eb;
+  --color-button-text: #ffffff;
+  --color-border: #e2e8f0;
+  --color-status-error-bg: #fee2e2;
+  --color-status-error-text: #b91c1c;
+  --color-status-loading-bg: #e0f2fe;
+  --color-status-loading-text: #0369a1;
+  --color-status-empty-bg: #f1f5f9;
+  --color-status-empty-text: #475569;
+  --color-window-empty-text: #94a3b8;
+  --color-badge-success-bg: #dcfce7;
+  --color-badge-success-text: #15803d;
+  --color-badge-warning-bg: #fef9c3;
+  --color-badge-warning-text: #a16207;
+  --color-floating-bg: rgba(15, 23, 42, 0.85);
+  --color-floating-border: rgba(15, 23, 42, 0.2);
+  --color-floating-icon: #f8fafc;
+}
+
+:root[data-theme='dark'] {
+  --color-text-primary: #f8fafc;
+  --color-text-secondary: #e2e8f0;
+  --color-text-muted: #cbd5f5;
+  --color-page-bg: #0f172a;
+  --color-body-bg: #020617;
+  --color-panel-bg: #111827;
+  --color-panel-shadow: rgba(0, 0, 0, 0.55);
+  --color-control-bg: #1f2937;
+  --color-chip-active-bg: #f8fafc;
+  --color-chip-active-text: #0f172a;
+  --color-chip-bg: #1f2937;
+  --color-button-bg: #3b82f6;
+  --color-button-text: #f8fafc;
+  --color-border: #1f2937;
+  --color-status-error-bg: #7f1d1d;
+  --color-status-error-text: #fecaca;
+  --color-status-loading-bg: #1e3a8a;
+  --color-status-loading-text: #dbeafe;
+  --color-status-empty-bg: #1e293b;
+  --color-status-empty-text: #cbd5f5;
+  --color-window-empty-text: #94a3b8;
+  --color-badge-success-bg: #14532d;
+  --color-badge-success-text: #bbf7d0;
+  --color-badge-warning-bg: #713f12;
+  --color-badge-warning-text: #fde68a;
+  --color-floating-bg: rgba(248, 250, 252, 0.9);
+  --color-floating-border: rgba(248, 250, 252, 0.3);
+  --color-floating-icon: #0f172a;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background-color: var(--color-body-bg);
+  color: var(--color-text-primary);
+}
+
+#app {
+  min-height: 100vh;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 2.5rem 1.5rem 3rem;
+  background-color: var(--color-page-bg);
+  color: var(--color-text-primary);
+}
+
+a {
+  color: inherit;
+}

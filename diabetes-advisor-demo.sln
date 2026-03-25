@@ -1,0 +1,78 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.2.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DiabetesAdvisor.Agents", "DiabetesAdvisor.Agents\DiabetesAdvisor.Agents.csproj", "{FB9C7416-ECCD-1765-09EA-08764636C296}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DiabetesAdvisor.ApiService", "DiabetesAdvisor.ApiService\DiabetesAdvisor.ApiService.csproj", "{9FC955A4-2290-C381-3BCD-B54CCBCFFD85}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DiabetesAdvisor.AppHost", "DiabetesAdvisor.AppHost\DiabetesAdvisor.AppHost.csproj", "{5EE4061A-D93C-1F66-622F-EBDDD2FF686B}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DiabetesAdvisor.Application", "DiabetesAdvisor.Application\DiabetesAdvisor.Application.csproj", "{93825104-0F76-8CE0-4EEA-0E39E74EF6CB}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DiabetesAdvisor.Domain", "DiabetesAdvisor.Domain\DiabetesAdvisor.Domain.csproj", "{68F71945-A877-DE46-3903-79D5178781F2}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DiabetesAdvisor.Infrastructure.Mcp", "DiabetesAdvisor.Infrastructure.Mcp\DiabetesAdvisor.Infrastructure.Mcp.csproj", "{463CD479-A261-A4EC-6D63-C1747E6B949C}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DiabetesAdvisor.Infrastructure.Nightscout", "DiabetesAdvisor.Infrastructure.Nightscout\DiabetesAdvisor.Infrastructure.Nightscout.csproj", "{3B7BE17F-A5E8-A22F-83CD-98B1D70BF05F}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DiabetesAdvisor.Infrastructure.Persistence", "DiabetesAdvisor.Infrastructure.Persistence\DiabetesAdvisor.Infrastructure.Persistence.csproj", "{5DB5B9AB-6053-8A67-C565-D843288B5C63}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DiabetesAdvisor.Infrastructure.SyncService", "DiabetesAdvisor.Infrastructure.SyncService\DiabetesAdvisor.Infrastructure.SyncService.csproj", "{3AA640EB-8195-2E96-5FA7-31F797ED0CFC}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DiabetesAdvisor.ServiceDefaults", "DiabetesAdvisor.ServiceDefaults\DiabetesAdvisor.ServiceDefaults.csproj", "{B67668E9-8CC6-5779-499C-EF09175A402B}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{FB9C7416-ECCD-1765-09EA-08764636C296}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{FB9C7416-ECCD-1765-09EA-08764636C296}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{FB9C7416-ECCD-1765-09EA-08764636C296}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{FB9C7416-ECCD-1765-09EA-08764636C296}.Release|Any CPU.Build.0 = Release|Any CPU
+		{9FC955A4-2290-C381-3BCD-B54CCBCFFD85}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9FC955A4-2290-C381-3BCD-B54CCBCFFD85}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9FC955A4-2290-C381-3BCD-B54CCBCFFD85}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9FC955A4-2290-C381-3BCD-B54CCBCFFD85}.Release|Any CPU.Build.0 = Release|Any CPU
+		{5EE4061A-D93C-1F66-622F-EBDDD2FF686B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5EE4061A-D93C-1F66-622F-EBDDD2FF686B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5EE4061A-D93C-1F66-622F-EBDDD2FF686B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5EE4061A-D93C-1F66-622F-EBDDD2FF686B}.Release|Any CPU.Build.0 = Release|Any CPU
+		{93825104-0F76-8CE0-4EEA-0E39E74EF6CB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{93825104-0F76-8CE0-4EEA-0E39E74EF6CB}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{93825104-0F76-8CE0-4EEA-0E39E74EF6CB}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{93825104-0F76-8CE0-4EEA-0E39E74EF6CB}.Release|Any CPU.Build.0 = Release|Any CPU
+		{68F71945-A877-DE46-3903-79D5178781F2}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{68F71945-A877-DE46-3903-79D5178781F2}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{68F71945-A877-DE46-3903-79D5178781F2}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{68F71945-A877-DE46-3903-79D5178781F2}.Release|Any CPU.Build.0 = Release|Any CPU
+		{463CD479-A261-A4EC-6D63-C1747E6B949C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{463CD479-A261-A4EC-6D63-C1747E6B949C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{463CD479-A261-A4EC-6D63-C1747E6B949C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{463CD479-A261-A4EC-6D63-C1747E6B949C}.Release|Any CPU.Build.0 = Release|Any CPU
+		{3B7BE17F-A5E8-A22F-83CD-98B1D70BF05F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3B7BE17F-A5E8-A22F-83CD-98B1D70BF05F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3B7BE17F-A5E8-A22F-83CD-98B1D70BF05F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3B7BE17F-A5E8-A22F-83CD-98B1D70BF05F}.Release|Any CPU.Build.0 = Release|Any CPU
+		{5DB5B9AB-6053-8A67-C565-D843288B5C63}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5DB5B9AB-6053-8A67-C565-D843288B5C63}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5DB5B9AB-6053-8A67-C565-D843288B5C63}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5DB5B9AB-6053-8A67-C565-D843288B5C63}.Release|Any CPU.Build.0 = Release|Any CPU
+		{3AA640EB-8195-2E96-5FA7-31F797ED0CFC}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3AA640EB-8195-2E96-5FA7-31F797ED0CFC}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3AA640EB-8195-2E96-5FA7-31F797ED0CFC}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3AA640EB-8195-2E96-5FA7-31F797ED0CFC}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B67668E9-8CC6-5779-499C-EF09175A402B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B67668E9-8CC6-5779-499C-EF09175A402B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B67668E9-8CC6-5779-499C-EF09175A402B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B67668E9-8CC6-5779-499C-EF09175A402B}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {5DB4084A-CE1E-41CD-9315-D7D6375BA8F2}
+	EndGlobalSection
+EndGlobal

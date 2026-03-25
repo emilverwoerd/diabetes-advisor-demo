@@ -1,0 +1,21 @@
+<Project Sdk="Microsoft.NET.Sdk.Worker">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UserSecretsId>dotnet-DiabetesAdvisor.Infrastructure.SyncService-c18ea9e3-93bc-478e-9afb-a62d56b3eedf</UserSecretsId>
+  </PropertyGroup>
+
+  <ItemGroup>
+    
+    <PackageReference Include="Microsoft.Extensions.Hosting" Version="11.0.0-preview.1.26104.118" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\DiabetesAdvisor.Application\DiabetesAdvisor.Application.csproj" />
+    <ProjectReference Include="..\DiabetesAdvisor.Infrastructure.Nightscout\DiabetesAdvisor.Infrastructure.Nightscout.csproj" />
+    <ProjectReference Include="..\DiabetesAdvisor.Infrastructure.Persistence\DiabetesAdvisor.Infrastructure.Persistence.csproj" />
+    <ProjectReference Include="..\DiabetesAdvisor.ServiceDefaults\DiabetesAdvisor.ServiceDefaults.csproj" />
+  </ItemGroup>
+</Project>
